@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+
+
+
+@theme {
+ /* Premium Sneaker Theme - Dark Luxurious */
+--color-background: #0E0F0E;           /* deep greenish black */
+--color-foreground: #EADDC4;           /* soft beige */
+
+--color-card: #121312;
+--color-card-foreground: #EADDC4;
+
+--color-popover: #181A19;
+--color-popover-foreground: #EADDC4;
+
+/* Golden Premium */
+--color-primary: #C79E63;              /* premium gold */
+--color-primary-foreground: #0E0F0E;
+
+/* Earthy tones */
+--color-secondary: #8B5A2B;            /* warm brown */
+--color-secondary-foreground: #EADDC4;
+
+--color-muted: #3A2B1A;                /* deep warm shadow */
+--color-muted-foreground: #CDBE9E;
+
+--color-accent: #B97A4A;               /* terracotta */
+--color-accent-foreground: #0E0F0E;
+
+--color-destructive: #EF4444;
+--color-destructive-foreground: #F9FAFB;
+
+--color-border: #1E201F;
+--color-input: #161816;
+--color-ring: #C79E63;
+
+
+    --radius: 0.75rem;
+
+     /* Gradients and special effects */
+    --color-gradient-primary: linear-gradient(135deg, hsl(36 44% 58%) 0%, hsl(28 42% 52%) 100%);
+    --color-gradient-bg: linear-gradient(135deg, hsl(160 14% 6%) 0%, hsl(160 14% 10%) 50%, hsl(30 26% 12%) 100%);
+    --color-shadow-glow: 0 0 60px hsl(36 44% 58% / 0.3);
+    --color-shadow-soft: 0 20px 60px hsl(0 0% 0% / 0.5);
+
+   
+    /* Font Families */
+
+    --font-Pop: 'Poppins', sans-serif;
+    --font-Orb: 'Orbitron', sans-serif;
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary via-accent to-primary bg-clip-text text-transparent;
+  }
+
+  .glow-gold {
+    text-shadow: 0 0 20px hsl(36 44% 58% / 0.5);
+  }
+
+  .float-animation {
+    animation: float 6s ease-in-out infinite;
+  }
+
+ @keyframes sneakerMove {
+  0%, 100% {
+    transform: rotate(-35deg) translateX(0);
+  }
+  50% {
+    transform: rotate(-35deg) translateX(25px);
+  }
+}
+
+.sneaker-tilt {
+  animation: sneakerMove 4s ease-in-out infinite;
+  transform-origin: center center;
+  filter: drop-shadow(0 8px 25px rgba(0, 0, 0, 0.4));
+}
+
+}
+
+
+
+
+
+
